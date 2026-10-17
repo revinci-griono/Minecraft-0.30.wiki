@@ -1,0 +1,1 @@
+Copyright @ 2026 Minecraft 0.30 Wiki. All Rights to Minecraft, Mojang, and Microsoft.
